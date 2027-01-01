@@ -1,0 +1,10 @@
+# Build output and local machine files
+target/
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example
+
+# Runtime state should not be committed
+state/
