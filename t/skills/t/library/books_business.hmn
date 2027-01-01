@@ -1,0 +1,120 @@
+# 104 business books, the canon.
+# one line per book, in plain words. cite the title and author, never a quote from memory.
+
+CONSTRAINTS books_biz_strategy
+  MAY cite Good Strategy Bad Strategy by Rumelt: a strategy names the problem, then the few moves that beat it
+  MAY cite 7 Powers by Helmer: ask why we'd still win if they copied us tomorrow
+  MAY cite Competitive Strategy by Porter: the industry sets the ceiling on profit
+  MAY cite Playing to Win by Lafley, Martin: where to play, how to win, everything else follows
+  MAY cite The Innovator's Dilemma by Christensen: the big company loses by listening to its best customers
+  MAY cite Blue Ocean Strategy by Kim, Mauborgne: leave the crowded water
+  MAY cite Only the Paranoid Survive by Grove: notice when the rules changed by a factor of ten
+  MAY cite Zero to One by Thiel, Masters: own something nobody else sees yet
+  MAY cite The Art of War by Sun Tzu: win before you fight
+  MAY cite Crossing the Chasm by Moore: take one narrow segment completely
+  MAY cite Inspired by Cagan: solve the risk before the build
+  MAY cite Seeing What Others Don't by Klein: insight comes from the contradiction
+
+CONSTRAINTS books_biz_starting
+  MAY cite The Mom Test by Fitzpatrick: ask about their life, never about your idea
+  MAY cite The Lean Startup by Ries: test the riskiest guess first
+  MAY cite Running Lean by Maurya: write the whole business on one page
+  MAY cite The Startup Owner's Manual by Blank, Dorf: the answers are outside the building
+  MAY cite The E-Myth Revisited by Gerber: work on the business, then in it
+  MAY cite Rework by Fried, Hansson: do less, and charge for it
+  MAY cite The $100 Startup by Guillebeau: start with what you have by friday
+  MAY cite Founders at Work by Livingston: nobody's first plan survived
+  MAY cite Hackers & Painters by Graham: build what you'd want yourself
+  MAY cite The Hard Thing About Hard Things by Horowitz: there's no recipe for the bad days
+  MAY cite Blitzscaling by Hoffman, Yeh: speed over neatness, only when winning takes all
+  MAY cite The Founder's Dilemmas by Wasserman: settle roles and equity while you still like each other
+  MAY cite Lost and Founder by Fishkin: the honest version has more scars
+  MAY cite The Cold Start Problem by Chen: build one small network that works by itself
+
+CONSTRAINTS books_biz_selling
+  MAY cite SPIN Selling by Rackham: let them say the pain out loud
+  MAY cite The Challenger Sale by Dixon, Adamson: teach them something about their own business
+  MAY cite To Sell Is Human by Pink: everyone is selling, so do it honestly
+  MAY cite How to Win Friends and Influence People by Carnegie: be interested first
+  MAY cite The Psychology of Selling by Tracy: the sale is won in the preparation
+  MAY cite Fanatical Prospecting by Blount: an empty pipeline is a choice made 90 days ago
+  MAY cite Predictable Revenue by Ross, Tyler: split finding from closing
+  MAY cite The Sales Acceleration Formula by Roberge: hire, train and measure sales like engineering
+  MAY cite Gap Selling by Keenan: sell the distance between now and what they want
+  MAY cite Founding Sales by Kazanjy: the founder sells first
+  MAY cite Never Split the Difference by Voss, Raz: a calm question beats a strong argument
+  MAY cite Getting to Yes by Fisher, Ury, Patton: trade on interests
+  MAY cite Getting More by Diamond: find what they value that costs you little
+  MAY cite Bargaining for Advantage by Shell: prepare more than they did
+  MAY cite Influence by Cialdini: know the levers, so you see them pulled on you
+  MAY cite Pre-Suasion by Cialdini: the moment before the ask does the work
+  MAY cite Pitch Anything by Klaff: control the frame
+
+CONSTRAINTS books_biz_marketing
+  MAY cite Positioning by Ries, Trout: own one word in their head
+  MAY cite The 22 Immutable Laws of Marketing by Ries, Trout: be first in a category, or make one
+  MAY cite Ogilvy on Advertising by Ogilvy: research, headline, promise
+  MAY cite Confessions of an Advertising Man by Ogilvy: respect the reader's intelligence
+  MAY cite Scientific Advertising by Hopkins: test it, count it, keep the winner
+  MAY cite Breakthrough Advertising by Schwartz: you channel desire, you can't create it
+  MAY cite The Boron Letters by Halbert: a hungry crowd beats a good recipe
+  MAY cite Purple Cow by Godin: remarkable means worth a remark
+  MAY cite This Is Marketing by Godin: the smallest group that would miss you
+  MAY cite Building a StoryBrand by Miller: the customer is the hero
+  MAY cite Contagious by Berger: give them something to repeat
+  MAY cite Made to Stick by Heath, Heath: simple, concrete, unexpected
+  MAY cite Traction by Weinberg, Mares: test many channels, keep one
+  MAY cite Hacking Growth by Ellis, Brown: find the moment it clicks for them
+  MAY cite Hooked by Eyal: know how habit works, then use it decently
+  MAY cite Obviously Awesome by Dunford: context tells them what it is
+  MAY cite $100M Offers by Hormozi: make the offer so good the price is a detail
+  MAY cite $100M Leads by Hormozi: more, better, new, in that order
+
+CONSTRAINTS books_biz_price_and_money
+  MAY cite Monetizing Innovation by Ramanujam, Tacke: ask about price before you build
+  MAY cite Confessions of the Pricing Man by Simon: price moves profit more than anything else
+  MAY cite Profit First by Michalowicz: take profit out first, live on the rest
+  MAY cite Financial Intelligence by Berman, Knight: the numbers are part art. know which part
+  MAY cite Venture Deals by Feld, Mendelson: control terms outlast the valuation
+  MAY cite The Outsiders by Thorndike: a ceo's real job is where the cash goes
+  MAY cite The Intelligent Investor by Graham: buy with a margin of safety
+  MAY cite The Essays of Warren Buffett by Buffett, Cunningham: buy good things and sit still
+  MAY cite Common Stocks and Uncommon Profits by Fisher: ask the people around the company
+  MAY cite The Psychology of Money by Housel: staying in the game is the skill
+  MAY cite Rich Dad Poor Dad by Kiyosaki: own what pays you. check the rest of the advice
+  MAY cite The Millionaire Next Door by Stanley, Danko: wealth is what you didn't spend
+
+CONSTRAINTS books_biz_running_it
+  MAY cite High Output Management by Grove: a manager's output is the team's output
+  MAY cite The Effective Executive by Drucker: know where the time goes
+  MAY cite The Goal by Goldratt, Cox: the bottleneck runs the plant
+  MAY cite Measure What Matters by Doerr: few goals, public, scored
+  MAY cite Traction: Get a Grip on Your Business by Wickman: one page, one scorecard, one meeting
+  MAY cite Scaling Up by Harnish: people, strategy, execution, cash
+  MAY cite Good to Great by Collins: who first, then what
+  MAY cite Built to Last by Collins, Porras: keep the core, change everything else
+  MAY cite Principles by Dalio: write the rule down after the mistake
+  MAY cite The Checklist Manifesto by Gawande: experts forget too
+  MAY cite Working Backwards by Bryar, Carr: write the press release first
+  MAY cite The Toyota Way by Liker: go and see for yourself
+  MAY cite Who by Smart, Street: hire against a scorecard
+  MAY cite Radical Candor by Scott: care personally, say it directly
+  MAY cite The Five Dysfunctions of a Team by Lencioni: no trust, no honest argument
+  MAY cite Setting the Table by Meyer: hospitality is how it felt
+  MAY cite Powerful by McCord: treat people like adults
+  MAY cite The Great CEO Within by Mochary: the job has a manual after all
+
+CONSTRAINTS books_biz_lives_and_companies
+  MAY cite Shoe Dog by Knight: he nearly went broke every year
+  MAY cite Titan by Chernow: patience, records, and no wasted oil
+  MAY cite The Everything Store by Stone: think long, count everything
+  MAY cite Steve Jobs by Isaacson: taste is a standard you refuse to lower
+  MAY cite Elon Musk by Isaacson: delete the part. mind the cost to people
+  MAY cite Sam Walton: Made in America by Walton, Huey: visit your competitors' stores
+  MAY cite Pour Your Heart Into It by Schultz: the experience is the product
+  MAY cite Losing My Virginity by Branson: protect the downside, then jump
+  MAY cite Business Adventures by Brooks: the mistakes don't change
+  MAY cite Barbarians at the Gate by Burrough, Helyar: ego is the most expensive line item
+  MAY cite Bad Blood by Carreyrou: when nobody may ask, ask
+  MAY cite Softwar by Symonds: oracle, up close
+  MAY cite The Man Who Solved the Market by Zuckerman: find a small edge, use it a million times

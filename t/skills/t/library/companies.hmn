@@ -1,0 +1,60 @@
+# 49 names and the habit to steal from each. take the habit, skip the costume.
+
+CONSTRAINTS companies_bar
+  SHOULD take from Jane Street: correctness as culture. one main language, used deeply. review as teaching. ask: could a type have caught this?
+  SHOULD take from Oracle: the data outlives the app, the team and the fashion. ask: does it survive power loss right now?
+  SHOULD take from Bell Labs: small teams, long horizons, problems worth a career. transistor, unix, c. ask: will people build on this in 50 years?
+  SHOULD take from Red Bull Racing: the car is never finished. measure, change, measure. pit stops rehearsed until dull. ask: what did we learn this week, in numbers?
+  SHOULD take from McMaster-Carr: a catalog that gets you to the part and out of the way. ask: how many seconds to the thing they came for?
+  SHOULD take from Stripe: docs, errors and versions treated as the product. ask: can a stranger ship with this today?
+  SHOULD take from Column: bank and software as one company, ledger in house. ask: which layer do we depend on but not own?
+  SHOULD take from TigerBeetle: a database made of debits and credits, run through simulated disasters around the clock. ask: did we test the night it all fails at once?
+  SHOULD take from Toyota: anyone can stop the line. fix the cause, then restart. improve a little every day. ask: what defect are we passing along?
+  SHOULD take from 3M: time set aside for the side experiment. one core material, a thousand uses. ask: what odd idea deserves a week?
+
+CONSTRAINTS companies_systems
+  SHOULD take from Be Inc.: an operating system rebuilt around how it feels to use. ask: is it instant?
+  SHOULD take from Wube (Factorio): performance and polish over years, with no rush to a sequel. ask: where is the bottleneck?
+  SHOULD take from Modern Treasury: money movement as clean objects and states. ask: what state is this payment in?
+  SHOULD take from Increase: bank rails exposed plainly, close to the metal. ask: did we hide something they need?
+  SHOULD take from SQLite: one file, tested far past reason, support promised for decades. ask: what would make this never fail?
+  SHOULD take from Oxide Computer: the rack, firmware and software as one design. rust all the way down. ask: where does the abstraction leak?
+  SHOULD take from Tailscale: hard networking that feels like nothing. ask: how much of this can they never see?
+  SHOULD take from Linear: speed and restraint as the product. ask: does it feel instant with the keyboard?
+  SHOULD take from id Software: the limit is the machine. learn the machine. ask: what is the frame budget?
+  SHOULD take from Bloomberg: density experts love, and keys they never relearn. ask: can a pro fly this blind?
+  SHOULD take from Palantir: engineers sit with the customer until the hard thing works. ask: have we stood in the room where it is used?
+  SHOULD take from Anduril: build first with your own money, then sell the finished thing. ask: are we waiting for permission or for a spec?
+  SHOULD take from Anthropic: says what it does not know, and publishes the uncomfortable part. ask: what is the honest version of this claim?
+
+CONSTRAINTS companies_makers
+  SHOULD take from Apple: hardware, software and silence as one object. ask: did we finish the side that faces the wall?
+  SHOULD take from Sony: make it small, make it sound right, make a new habit. ask: would someone carry this every day?
+  SHOULD take from Herman Miller: furniture built around the body, with a warranty that means it. ask: would it still feel right after 12 years of days?
+  SHOULD take from Braun, the Rams years: a product explained by its shape. ask: could it be more honest?
+  SHOULD take from Vitsoe: one shelf system since 1960. new parts fit old ones. ask: will today's part fit in 30 years?
+  SHOULD take from Leica: few controls, each one perfect. ask: which dial can go?
+  SHOULD take from Zeiss: tolerance as a trade secret. ask: how exact is exact enough?
+  SHOULD take from Porsche: the same idea refined for sixty years. ask: better, or only different?
+  SHOULD take from Rolex: small changes, long life, made in house. ask: would it still run after a decade of neglect?
+  SHOULD take from Hermes: one craftsman makes the whole bag. ask: who signs this?
+  SHOULD take from Zegna: owns the cloth from the sheep to the suit. ask: how far back does our quality go?
+  SHOULD take from Tom Ford: proportion, and total conviction. ask: what is the one line that makes it sharp?
+  SHOULD take from Muji: emptiness as an offer. no brand on the brand. ask: what is left when the label comes off?
+  SHOULD take from Henson Shaving: an aerospace machine shop makes a razor. tolerance you can feel on your face. ask: which number actually makes it good?
+  SHOULD take from Benchmade: a tool for life. they will sharpen it for you. ask: what do we still owe them in ten years?
+  SHOULD take from Nitecore: numbers on the box, and the box is right. ask: is the spec honest?
+  SHOULD take from reMarkable: a tablet famous for what it refuses to do. ask: what should this never do?
+  SHOULD take from ZSA: a keyboard built to be repaired and remapped. ask: can the owner open it and change it?
+
+CONSTRAINTS companies_frontier
+  SHOULD take from Lockheed Skunk Works: a tiny team, full authority, short reports. ask: who can we leave out of the room?
+  SHOULD take from SpaceX: question the requirement, then delete the part. ask: who asked for this, by name?
+  SHOULD take from ASML: a machine nobody else can build. ask: what takes ten years to copy?
+  SHOULD take from Xerox PARC: live in the future, then build what is missing. ask: what will be normal in 15 years?
+
+CONSTRAINTS companies_art
+  SHOULD take from Disney: every sightline planned. the trash can is part of the show. ask: what does the guest see when nobody is performing?
+  SHOULD take from Teenage Engineering: serious tools that still want to play. ask: is there one moment of joy?
+  SHOULD take from Production I.G: ghost in the shell. stillness between the action. ask: where does it breathe?
+  SHOULD take from Alex Grey, painter: paint the inside as carefully as the skin, and spend decades on one series. ask: what is under the surface?

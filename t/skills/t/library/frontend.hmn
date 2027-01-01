@@ -1,0 +1,47 @@
+# a good page is a well-lit room with one chair. you know where to sit.
+# working files are in starter/: astro.config.mjs, base.css, keys.ts
+
+CONSTRAINTS web_stack
+  MUST start with an Astro page and no JavaScript
+  SHOULD add one SolidJS island, in tsx, only for a part with state
+  MAY build a whole SolidJS app when it lives behind a login, still one page per job
+  MUST write plain CSS with one file of variables
+  NEVER add a UI kit, a CSS framework or a second JavaScript framework
+  MUST know the price: the first Solid island adds about 27 kB compressed, measured with Solid 2 on Astro 7
+
+CONSTRAINTS web_instant
+  MUST send HTML that reads well before any script runs
+  MUST preload on press, so the page is there when the finger lifts
+  SHOULD preload main nav links on hover
+  MUST make a link that changes something a button in a form. a preloaded link must be safe to fetch
+  SHOULD hydrate with client:visible or client:idle. client:load needs a reason
+  MUST give every image a width and a height
+  NEVER show a spinner or a skeleton. a wait you can see is a bug to fix
+  SHOULD stay under 10 kB of compressed JavaScript on a content page, and 50 kB on an app page
+  SHOULD land a warm click in under 100 ms
+
+CONSTRAINTS web_space
+  MUST give each page one job. a second job is a second page with its own address
+  MUST leave unused space empty
+  MUST keep text to one column, 65 characters wide. tables may run wider
+  MUST space from one scale: 4, 8, 16, 32, 64, 128. when unsure, take the bigger one
+  SHOULD separate with space first, a hairline second, a box never
+
+CONSTRAINTS web_style
+  MUST stop at two text sizes, two weights and one accent
+  MUST swap only the variables for light mode
+  NEVER use shadows, gradients, rounded cards or entrance animations
+
+CONSTRAINTS web_keys
+  MUST move with j and k, jump with gg and G, open with enter, go back and forward with H and L, search with slash
+  MUST move real focus, so tab, screen readers and enter keep working
+  MUST let the mouse do everything too
+  NEVER take a key while someone is typing, or with ctrl, cmd or alt held
+
+FLOW before_a_page_ships
+  read it with JavaScript off
+  do every job with only keys
+  do every job with only the mouse
+  look at 360 pixels wide and at double zoom
+  write the measured sizes in the pull request
+  remove one thing

@@ -1,0 +1,100 @@
+# 80 books on philosophy, faith, craft, money, history, writing, and stories.
+# one line per book, in plain words. cite the title and author, never a quote from memory.
+
+CONSTRAINTS books_other_philosophy
+  MAY cite Nicomachean Ethics by Aristotle: eudaimonia, from the source
+  MAY cite The Republic by Plato: what a just person is, by way of a city
+  MAY cite Tao Te Ching by Lao Tzu: the soft thing wins, slowly
+  MAY cite Thus Spoke Zarathustra by Nietzsche: make your values, then live up to them
+  MAY cite Beyond Good and Evil by Nietzsche: question the thing everyone nods at
+  MAY cite The Myth of Sisyphus by Camus: push the rock and mean it
+  MAY cite The Book of Five Rings by Musashi: train until it is plain
+  MAY cite Hagakure by Yamamoto: decide, then move
+  MAY cite Zen in the Art of Archery by Herrigel: the shot falls when it's ready
+
+CONSTRAINTS books_other_faith_and_stillness
+  MAY cite Sayings of the Desert Fathers by trans. Ward: noise, ego, stillness
+  MAY cite The Way of a Pilgrim by Anonymous: one prayer, all day
+  MAY cite Confessions by Augustine: restless until it rests
+  MAY cite The Ladder of Divine Ascent by Climacus: virtue one rung at a time
+  MAY cite Mere Christianity by Lewis: the plain case, plainly made
+  MAY cite The Brothers Karamazov by Dostoevsky: every question, in one family
+
+CONSTRAINTS books_other_less
+  MAY cite Walden by Thoreau: what a thing costs, counted in life
+  MAY cite The Laws of Simplicity by Maeda: reduce, organize, save time
+  MAY cite In Praise of Shadows by Tanizaki: leave some of it dark
+  MAY cite Goodbye, Things by Sasaki: owning less, from someone who did it
+
+CONSTRAINTS books_other_craft_and_design
+  MAY cite The Art of Doing Science and Engineering by Hamming: work on what matters. bell labs, first hand
+  MAY cite The Timeless Way of Building by Alexander: make places that feel alive
+  MAY cite A Pattern Language by Alexander, Ishikawa, Silverstein: good parts have names
+  MAY cite Shop Class as Soulcraft by Crawford: the work answers back
+  MAY cite Zen and the Art of Motorcycle Maintenance by Pirsig: quality is attention
+  MAY cite The Design of Everyday Things by Norman: if they pushed a pull door, the door is wrong
+  MAY cite The Elements of Typographic Style by Bringhurst: type serves the text
+  MAY cite The Visual Display of Quantitative Information by Tufte: ink should carry data
+  MAY cite Steal Like an Artist by Kleon: copy many, credit all
+  MAY cite The Creative Act by Rubin: notice more
+  MAY cite How to Build a Car by Newey: f1, from the designer behind red bull's champions
+
+CONSTRAINTS books_other_thinking
+  MAY cite Thinking in Systems by Meadows: look for the loop
+  MAY cite Thinking in Bets by Duke: a good call can lose
+  MAY cite The Black Swan by Taleb: the big one isn't in the data
+  MAY cite Antifragile by Taleb: gain from the shake
+  MAY cite Skin in the Game by Taleb: trust the one who pays if he's wrong
+  MAY cite Superforecasting by Tetlock, Gardner: small updates, often
+  MAY cite How to Solve It by Polya: understand it before you solve it
+  MAY cite Godel, Escher, Bach by Hofstadter: loops that notice themselves
+  MAY cite The Structure of Scientific Revolutions by Kuhn: the frame changes before the facts do
+  MAY cite Modern Poker Theory by Acevedo: decide well with half the cards hidden
+  MAY cite The Theory of Poker by Sklansky: play as if you saw their hand
+
+CONSTRAINTS books_other_money_and_banks
+  MAY cite The New Lombard Street by Mehrling: how dealers and central banks move money
+  MAY cite Payments Systems in the U.S. by Benson, Loftesness, Jones: every rail, explained
+  MAY cite The Anatomy of the Swipe by Yaptangco: cards, step by step
+  MAY cite Broken Money by Alden: money is technology
+  MAY cite The Bitcoin Standard by Ammous: hard money, argued hard. read a critic after
+  MAY cite Debt: The First 5,000 Years by Graeber: credit came before coins
+  MAY cite Lords of Finance by Ahamed: four bankers, one crash
+  MAY cite When Genius Failed by Lowenstein: smart, sure, and levered
+  MAY cite Liar's Poker by Lewis: what incentives do to people
+  MAY cite The Big Short by Lewis: read the actual document
+  MAY cite Options, Futures, and Other Derivatives by Hull: pricing risk
+  MAY cite Fortune's Formula by Poundstone: size the bet to the edge
+  MAY cite Against the Gods by Bernstein: how we learned to count risk
+
+CONSTRAINTS books_other_history_and_builders
+  MAY cite The Idea Factory by Gertner: how bell labs ran
+  MAY cite The Dream Machine by Waldrop: the people who saw computers coming
+  MAY cite Masters of Doom by Kushner: two people, no sleep, a new industry
+  MAY cite The Soul of a New Machine by Kidder: what shipping costs
+  MAY cite Skunk Works by Rich, Janos: small team, short reports
+  MAY cite Hackers by Levy: the ethic, before the money
+  MAY cite Where Wizards Stay Up Late by Hafner, Lyon: the internet was a side job
+  MAY cite UNIX: A History and a Memoir by Kernighan: from someone in the room
+  MAY cite The Making of the Atomic Bomb by Rhodes: genius with consequences
+  MAY cite The Power Broker by Caro: power is built, one permit at a time
+  MAY cite The Lessons of History by Durant, Durant: it repeats, in new clothes
+  MAY cite Sapiens by Harari: shared stories run the place. check the details
+
+CONSTRAINTS books_other_writing
+  MAY cite On Writing Well by Zinsser: clear out the clutter
+  MAY cite The Elements of Style by Strunk, White: omit needless words
+  MAY cite Politics and the English Language by Orwell: vague words hide things
+  MAY cite Several Short Sentences About Writing by Klinkenborg: one sentence at a time
+  MAY cite On Writing by King: read a lot, write a lot, cut a tenth
+  MAY cite Bird by Bird by Lamott: the first draft is allowed to be bad
+
+CONSTRAINTS books_other_stories_worth_stealing_from
+  MAY cite Neuromancer by Gibson: the future, already worn out
+  MAY cite Snow Crash by Stephenson: funny and too accurate
+  MAY cite Cryptonomicon by Stephenson: math, money, war
+  MAY cite Altered Carbon by Morgan: the self as a file
+  MAY cite Do Androids Dream of Electric Sheep? by Dick: what counts as real
+  MAY cite Dune by Herbert: plans inside plans. fear is the mind's problem
+  MAY cite Siddhartha by Hesse: nobody can hand it to you
+  MAY cite The Old Man and the Sea by Hemingway: beaten, and still upright

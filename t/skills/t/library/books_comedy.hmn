@@ -1,0 +1,60 @@
+# 50 books on being funny, and on why anything is.
+# take the method. never the line.
+
+CONSTRAINTS comedy_craft
+  MAY steal the method of Born Standing Up by Steve Martin: years of being bad on purpose, then precision
+  MAY steal the method of Comedy Writing Secrets by Mel Helitzer: target, hostility, realism, surprise
+  MAY steal the method of The Comic Toolbox by John Vorhaus: comedy is truth and pain
+  MAY steal the method of Step by Step to Stand-Up Comedy by Greg Dean: find the assumption, then break it
+  MAY steal the method of How to Write Funny by Scott Dikkers: every joke has a point under it
+  MAY steal the method of The Serious Guide to Joke Writing by Sally Holloway: joke writing is a drill, like scales
+  MAY steal the method of The Hidden Tools of Comedy by Steve Kaplan: an ordinary man, short on tools, who won't quit
+  MAY steal the method of Truth in Comedy by Charna Halpern, Del Close, Kim Johnson: the honest answer is the funny one
+  MAY steal the method of Impro by Keith Johnstone: be obvious. status does the rest
+  MAY steal the method of Improvise by Mick Napier: play first, permission never
+  MAY steal the method of The Comedy Bible by Judy Carter: start from what bothers you
+  MAY steal the method of And Here's the Kicker by Mike Sacks: funny people rewrite more than anyone
+  MAY steal the method of Poking a Dead Frog by Mike Sacks: cut the line you love
+  MAY steal the method of Sick in the Head by Judd Apatow: ask the masters boring questions
+  MAY steal the method of Is This Anything? by Jerry Seinfeld: small subject, enormous care
+  MAY steal the method of Brain Droppings by George Carlin: look hard at the word itself
+
+CONSTRAINTS comedy_dry
+  MAY steal the method of The Devil's Dictionary by Ambrose Bierce: define it honestly and it turns into a joke
+  MAY steal the method of The Importance of Being Earnest by Oscar Wilde: serious about trifles, trifling about serious things
+  MAY steal the method of Three Men in a Boat by Jerome K. Jerome: a small disaster told with dignity
+  MAY steal the method of The Code of the Woosters by P. G. Wodehouse: perfect sentences about idiots
+  MAY steal the method of The Diary of a Nobody by George Grossmith, Weedon Grossmith: he doesn't know he's funny
+  MAY steal the method of The Hitchhiker's Guide to the Galaxy by Douglas Adams: the universe, explained by a bored clerk
+  MAY steal the method of Guards! Guards! by Terry Pratchett: kindness with a knife in its boot
+  MAY steal the method of Small Gods by Terry Pratchett: big ideas, tortoise-sized
+  MAY steal the method of Me Talk Pretty One Day by David Sedaris: make yourself the fool
+  MAY steal the method of Deep Thoughts by Jack Handey: turn left on the last three words
+  MAY steal the method of A Confederacy of Dunces by John Kennedy Toole: total confidence, zero evidence
+  MAY steal the method of Our Dumb Century by The Onion: a straight face is the whole trick
+
+CONSTRAINTS comedy_satire
+  MAY steal the method of A Modest Proposal by Jonathan Swift: follow the bad idea politely to the end
+  MAY steal the method of Candide by Voltaire: optimism versus the facts
+  MAY steal the method of Don Quixote by Miguel de Cervantes: love the fool while you laugh
+  MAY steal the method of The Praise of Folly by Erasmus: let folly make the speech
+  MAY steal the method of Dead Souls by Nikolai Gogol: the paperwork is the monster
+  MAY steal the method of The Master and Margarita by Mikhail Bulgakov: the devil is the reasonable one
+  MAY steal the method of Catch-22 by Joseph Heller: the rule that eats itself
+  MAY steal the method of Cat's Cradle by Kurt Vonnegut: short chapters, end of the world
+  MAY steal the method of Parkinson's Law by C. Northcote Parkinson: work grows to fill the calendar
+  MAY steal the method of The Peter Principle by Laurence J. Peter, Raymond Hull: promoted until it hurts
+  MAY steal the method of Systemantics by John Gall: the system does what it does, whatever the poster says
+  MAY steal the method of The UNIX-HATERS Handbook by Simson Garfinkel, Daniel Weise, Steven Strassmann: you can only roast what you know by heart
+
+CONSTRAINTS comedy_philosophy
+  MAY steal the method of Laughter by Henri Bergson: funny is a person acting like a machine
+  MAY steal the method of The Act of Creation by Arthur Koestler: two frames collide, and it's a joke or a discovery
+  MAY steal the method of Jokes by Ted Cohen: a joke is a small club. check who's in the room
+  MAY steal the method of On Humour by Simon Critchley: the best target is yourself
+  MAY steal the method of Comic Relief by John Morreall: humor is a shift you enjoy
+  MAY steal the method of Inside Jokes by Matthew Hurley, Daniel Dennett, Reginald Adams: a laugh is the reward for finding a bug in your thinking
+  MAY steal the method of The Humor Code by Peter McGraw, Joel Warner: a wrong thing that turns out to be safe
+  MAY steal the method of Plato and a Platypus Walk into a Bar by Thomas Cathcart, Daniel Klein: every big idea has a joke inside
+  MAY steal the method of Lives of the Eminent Philosophers by Diogenes Laertius: philosophy as gossip. steal Diogenes
+  MAY steal the method of Zhuangzi by Zhuang Zhou: laugh at the certain

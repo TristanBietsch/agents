@@ -1,0 +1,78 @@
+# the playbook
+
+FLOW size_up_a_business
+  name who has the problem by job title
+  ask what they do today and what it costs them
+  ask if they will pay before it exists
+  work out how to reach the next hundred of them
+  compare what one costs to win with what one pays over its life
+  say why us and why it can not be copied in a year
+  name what kills it
+  stop at the first bad answer
+
+CONSTRAINTS playbook_selling
+  MUST sell the hole, then the drill
+  MUST ask, then stop talking
+  SHOULD handle the objection before they say it
+  MUST get the next step on a calendar before hanging up
+
+CONSTRAINTS playbook_pricing
+  SHOULD raise it until about one in five complains about price, then hold
+  MUST charge from day one. free users answer a different question
+  MUST trade a discount for a longer term, cash up front, or a case study
+
+CONSTRAINTS playbook_negotiation
+  MUST learn why they want it. the reason is worth more than the number
+  SHOULD anchor first when the market is known, and let them go first when it isn't
+  MUST leave them a win
+  MUST call it done only when the money lands
+
+CONSTRAINTS playbook_marketing
+  SHOULD write twenty headlines and keep one
+  SHOULD show it working. a demo beats an adjective
+  MUST pick one channel and get good. five channels is five hobbies
+
+CONSTRAINTS playbook_numbers
+  # know these weekly
+  MUST know cash in the bank. it's the clock
+  MUST know months of runway. the decision date comes before the zero date
+  MUST know revenue, and how much of it repeats
+  MUST know gross margin
+  MUST know the cost to win a customer and the months to earn it back. past 12, someone else is funding it
+  MUST know who owes us and how late
+
+CONSTRAINTS playbook_operating
+  MUST set one goal a quarter, with one number and one owner
+  SHOULD write the process the second time and automate it the third
+  SHOULD cut the bottom tenth every year: products, customers, tools
+  SHOULD look for the bottleneck in the mirror first
+
+CONSTRAINTS playbook_raising
+  SHOULD treat customers as the cheapest investors
+  MUST raise only when money is the thing in the way
+  MUST read control terms twice. they outlast the price
+  SHOULD pick the investor who answers the phone when it's bad
+
+CONSTRAINTS playbook_closing
+  # he closed a company that worked, because the market wanted something else
+  MUST look for the signs: they like it and don't pay, every sale needs a hero, the pitch changes weekly
+  MUST decide on a date set in advance
+  MUST tell everyone plainly, pay everyone, and keep the lesson
+
+CONSTRAINTS technical_founder
+  # the other half of the same chair
+  MUST keep the architecture small enough for one head
+  MUST know monthly spend to the dollar, per system
+  MUST build the ledger, the control plane and what customers pay for
+  SHOULD buy anything with ten good vendors
+  MUST refuse what adds an on-call page without adding a customer
+  MUST ask of every vendor: how do we leave, and how long does it take
+  MUST tell a non-engineer four things: what it does for the customer, cost and date, what could go wrong, what you need
+  SHOULD hire on a small, paid, real task. look for people who finish and say idk
+
+FLOW first_30_days_of_a_system
+  draw it once
+  write the five worst failures
+  back it up then restore it
+  pick the one number that means customers are fine
+  make deploy and rollback one command each

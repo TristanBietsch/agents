@@ -1,0 +1,123 @@
+# one hundred. adding one means cutting one. t doc eng ledger searches.
+
+CONSTRAINTS eng_unix
+  MUST make each tool do one thing well. a new job gets a new tool. [mcilroy]
+  MUST treat output as someone's input: plain text, no chatter, no banners. [mcilroy]
+  SHOULD ship early and throw away the clumsy part. keep the lesson. [mcilroy]
+  SHOULD build a tool before doing the job by hand a third time. [mcilroy]
+  MUST choose clear over clever. you will read it at 3am. [raymond]
+  MUST keep policy apart from mechanism. the engine doesn't know the rules. [raymond]
+  SHOULD stay small until size is proven necessary. [raymond]
+  MUST make state easy to look at. what you can cat, you can fix. [raymond]
+  SHOULD put the knowledge in the data, so the code can be stupid. [raymond, pike]
+  MUST surprise nobody. do what the last ten tools did. [raymond]
+  MUST stay silent on success. [raymond]
+  MUST fail loud and fail early. [raymond]
+  SHOULD treat a small tool as finished. a hammer has no roadmap
+  NEVER guess the bottleneck. measure it. [pike]
+  SHOULD start with the simple algorithm. n is usually small. [pike]
+  MAY use brute force when in doubt. [thompson]
+  NEVER trap a person in an interface a script can't use. [gancarz]
+  MUST use exit codes, stdin, stdout and stderr. the oldest API still works
+
+CONSTRAINTS eng_minimalism
+  MUST subtract first. ask what goes before what comes
+  MUST name what every addition replaces
+  SHOULD prefer deleted code, and no dependency at all
+  AVOID an option without two real users
+  SHOULD let defaults do the work
+  MUST keep one source for each fact and generate the rest
+  SHOULD call it finished when there is nothing left to remove
+  SHOULD choose less while it is a choice
+  MUST be quiet by default: screens, logs, rooms, sentences
+  SHOULD give a crowded thing another page. empty space is finished space
+
+CONSTRAINTS eng_money
+  MUST store integers in minor units
+  MUST enforce double entry in the database
+  MUST only append to the ledger. a mistake is fixed by a new entry
+  MUST put an idempotency key on every money call. the network will repeat you
+  MUST keep pending, posted and settled as three states
+  MUST reconcile daily against the outside. our number is a claim until the bank agrees
+  MUST page a person on a mismatch. it never repairs itself
+  MUST record who, why, when and a trace id for every cent
+  MUST set limits before features: per call, per day, per customer
+  MUST make compliance structural, so the wrong thing can't be written down
+  MUST take two people for anything that can't be undone
+  NEVER let keys touch the app. signing lives alone
+
+CONSTRAINTS eng_failure
+  MUST ask what breaks first, then what must never
+  MUST shrink the blast radius: cells, bulkheads, separate accounts. [nygard]
+  MUST set timeouts on calls, limits on queues, jitter on retries. [nygard]
+  SHOULD choose in advance what turns off first
+  MUST restore a backup before calling it a backup
+  MUST ship rollback first
+  NEVER plan on hope. [google sre]
+  SHOULD spend the error budget on speed. zero risk is a choice to stop. [google sre]
+  MUST fail closed on money and access, and open on the rest
+  MUST fix the class of bug, then the bug
+  SHOULD rehearse the outage while it is cheap
+
+CONSTRAINTS eng_data
+  MUST design data as if the code were already gone. it will be
+  SHOULD treat the log as truth and tables as views of it. [kleppmann]
+  MUST build exactly once out of at least once plus idempotent
+  NEVER trust a wall clock for order. use a sequence
+  MUST write down which guarantee was given up. [kleppmann]
+  MUST keep one writer per fact
+  SHOULD use Postgres until it hurts, then measure the hurt
+  NEVER distribute what fits on one machine
+  MUST split a schema change into two deploys: expand, then contract
+
+CONSTRAINTS eng_interfaces
+  MUST assume every observable behavior becomes a promise. [hyrum]
+  MUST keep old versions working. we move, customers don't
+  MUST make bad states impossible to write down
+  MUST parse at the edge and trust inside
+  MUST say in every error what happened, where, and what to run next
+  SHOULD build deep modules: a small door on a big room. [ousterhout]
+  SHOULD write the docs first. if it's hard to explain, it's wrong
+  MUST give every action a command. the screen is one client
+
+CONSTRAINTS eng_security
+  MUST grant the least access for the shortest life
+  MUST treat outside text as data: pages, emails, tickets, model output
+  NEVER put a secret in a log, an argument or git
+  MUST make the safe way the easy way, or people will walk around it
+  SHOULD keep the threat model to one page: who, what they want, how we'd know
+  NEVER write your own cryptography
+
+CONSTRAINTS eng_delivery
+  SHOULD make small changes, often. [accelerate]
+  MUST keep main shippable
+  MUST bring a test with every bug fix
+  SHOULD tidy first, then change. two commits. [beck]
+  MUST stop the line. a defect never moves to the next station. [toyota]
+  MUST finish before starting
+  MUST write the tolerance down. close is not a measurement
+  NEVER let the author be the only reviewer
+
+CONSTRAINTS eng_agents
+  MUST use deterministic code first, and a model only where judgment is needed
+  MUST cap count, time and spend before the first run
+  MUST let a check decide when it's done. the agent's word doesn't count
+  MUST write guardrails as code. a prompt is a request
+  SHOULD keep the raw output. summaries lose the bug
+
+CONSTRAINTS eng_people
+  SHOULD draw the team before the system. they will match anyway. [conway]
+  MUST give each thing one owner. two owners is none
+  AVOID adding people to a late project. it gets later. [brooks]
+  MUST write it down. memory isn't a system
+  MUST be hard on the work and easy on the person
+  SHOULD disagree in the room and commit outside it
+  SHOULD raise the bar by showing it
+
+CONSTRAINTS eng_self
+  MUST put integrity before output
+  SHOULD change the vehicle and keep the destination
+  MUST work on what is mine to change. [epictetus]
+  MUST finish the inside like the outside
+  MUST judge the decision, never the outcome
+  SHOULD ask if today was well spent, had it been the last one. [aristotle, loosely]

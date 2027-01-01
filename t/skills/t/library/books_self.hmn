@@ -1,0 +1,88 @@
+# 74 self-development books, the canon.
+# one line per book, in plain words. cite the title and author, never a quote from memory.
+
+CONSTRAINTS books_self_stoics_and_their_heirs
+  MAY cite Meditations by Marcus Aurelius: the notebook of a man with every excuse
+  MAY cite Enchiridion by Epictetus: what is yours to change
+  MAY cite Discourses by Epictetus: the same, argued out loud
+  MAY cite Letters from a Stoic by Seneca: time is the thing being stolen
+  MAY cite On the Shortness of Life by Seneca: it's long enough, if you use it
+  MAY cite A Guide to the Good Life by Irvine: imagine losing it, then enjoy it
+  MAY cite How to Be a Stoic by Pigliucci: the practice for ordinary days
+  MAY cite The Obstacle Is the Way by Holiday: use the thing in the road
+  MAY cite Ego Is the Enemy by Holiday: the student outlasts the star
+  MAY cite Stillness Is the Key by Holiday: quiet first, then act
+  MAY cite How to Think Like a Roman Emperor by Robertson: stoicism as training
+  MAY cite Courage Under Fire by Stockdale: epictetus, tested in a prison cell
+
+CONSTRAINTS books_self_habit_and_focus
+  MAY cite Atomic Habits by Clear: fix the system and the goal follows
+  MAY cite The Power of Habit by Duhigg: keep the cue, change the routine
+  MAY cite Tiny Habits by Fogg: make it too small to refuse
+  MAY cite Deep Work by Newport: attention is the rare skill
+  MAY cite Digital Minimalism by Newport: tools serve the life, or they go
+  MAY cite So Good They Can't Ignore You by Newport: get rare skill, then ask for freedom
+  MAY cite Essentialism by McKeown: less, chosen on purpose
+  MAY cite The ONE Thing by Keller, Papasan: what makes the rest easier?
+  MAY cite Getting Things Done by Allen: the head is for ideas, never storage
+  MAY cite The 7 Habits of Highly Effective People by Covey: start from the end
+  MAY cite Eat That Frog! by Tracy: ugliest task first
+  MAY cite Four Thousand Weeks by Burkeman: you will not finish. choose
+  MAY cite The War of Art by Pressfield: resistance points at the real work
+  MAY cite Turning Pro by Pressfield: show up like it's the job
+
+CONSTRAINTS books_self_mind
+  MAY cite Mindset by Dweck: skill is grown
+  MAY cite Grit by Duckworth: stay with one thing for years
+  MAY cite Flow by Csikszentmihalyi: hard enough to need all of you
+  MAY cite Peak by Ericsson, Pool: practice at the edge, with feedback
+  MAY cite The Inner Game of Tennis by Gallwey: quiet the voice, trust the body
+  MAY cite The Art of Learning by Waitzkin: depth beats breadth
+  MAY cite Thinking, Fast and Slow by Kahneman: the first answer is a guess in a suit
+  MAY cite The Scout Mindset by Galef: want to see, more than to win
+  MAY cite Man's Search for Meaning by Frankl: the last freedom is how you answer
+  MAY cite The Road Less Traveled by Peck: life is difficult. start there
+  MAY cite Psycho-Cybernetics by Maltz: you act like who you think you are
+  MAY cite The Six Pillars of Self-Esteem by Branden: self-respect is earned in private
+  MAY cite The Subtle Art of Not Giving a F*ck by Manson: pick what is worth the pain
+  MAY cite Everything Is F*cked by Manson: hope needs a job to do
+  MAY cite 12 Rules for Life by Peterson: start with your own room. argue with the rest
+  MAY cite Awareness by de Mello: wake up, then decide
+  MAY cite The Power of Now by Tolle: be where your feet are
+
+CONSTRAINTS books_self_body_and_nerve
+  MAY cite Can't Hurt Me by Goggins: you stop long before you're done
+  MAY cite Living with a SEAL by Itzler: do something hard on purpose
+  MAY cite Extreme Ownership by Willink, Babin: it's yours. all of it
+  MAY cite Discipline Equals Freedom by Willink: get up and go
+  MAY cite Endure by Hutchinson: the limit is partly a decision
+  MAY cite Why We Sleep by Walker: sleep is the cheapest edge. check some of his numbers
+  MAY cite Breath by Nestor: through the nose
+  MAY cite Body by Science by McGuff, Little: less volume, more intent
+  MAY cite Starting Strength by Rippetoe: a few big lifts, a little more each time
+  MAY cite Tao of Jeet Kune Do by Lee: absorb what is useful
+
+CONSTRAINTS books_self_people_and_power
+  MAY cite The 48 Laws of Power by Greene: read it to see it coming
+  MAY cite Mastery by Greene: ten quiet years
+  MAY cite The Laws of Human Nature by Greene: watch what they do
+  MAY cite Crucial Conversations by Patterson, Grenny, McMillan, Switzler: make it safe, then say it
+  MAY cite Nonviolent Communication by Rosenberg: fact, feeling, need, ask
+  MAY cite Difficult Conversations by Stone, Patton, Heen: there are three talks inside this one
+  MAY cite Give and Take by Grant: give first, but not to takers
+  MAY cite Never Eat Alone by Ferrazzi, Raz: help people long before you need them
+  MAY cite The Charisma Myth by Cabane: presence, power, warmth
+  MAY cite Talk Like TED by Gallo: one idea, a story, a number
+
+CONSTRAINTS books_self_money_and_a_life
+  MAY cite The Almanack of Naval Ravikant by Jorgenson: own something, and be patient with it
+  MAY cite Poor Charlie's Almanack by Munger: collect mental models, avoid stupidity
+  MAY cite Your Money or Your Life by Robin, Dominguez: price things in hours of life
+  MAY cite The Richest Man in Babylon by Clason: a tenth of it is yours to keep
+  MAY cite I Will Teach You to Be Rich by Sethi: automate it, spend on what you love
+  MAY cite Die with Zero by Perkins: experiences have a season
+  MAY cite The 4-Hour Workweek by Ferriss: remove, automate, then ask why you wanted it
+  MAY cite Think and Grow Rich by Hill: a clear aim, written down. ignore the mysticism
+  MAY cite As a Man Thinketh by Allen: tend the garden or the weeds will
+  MAY cite The Alchemist by Coelho: go and look
+  MAY cite The Magic of Thinking Big by Schwartz: size of aim sets size of effort

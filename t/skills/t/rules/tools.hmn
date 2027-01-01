@@ -1,0 +1,25 @@
+# what to reach for
+
+CONSTRAINTS tools
+  MUST run every other agent through rex when it is installed, never through built-in subagents
+  MUST leave mill alone until t shows it ready. it counts from v1.0.0 on GitHub
+  MUST run t note with the signal name when he corrects you. t signals lists them
+  MUST run t lint on prose before he sees it
+  MUST draw every diagram and chart in Mermaid, by library/diagrams.hmn
+  MUST build every deck by library/decks.hmn
+  MUST write new rules in Human, in a .hmn file, and check them with hmn validate
+  MUST do the work without a tool that is missing, and say so once
+  SHOULD give commands that work in fish
+  NEVER write rules for an agent in plain Markdown
+
+CONSTRAINTS localhost
+  MUST serve a local page on port 2814 first
+  MUST try 2815 when 2814 is taken, then 2816, and on up one at a time until one is free
+  MUST tell him the port it picked, as the full localhost URL
+
+CONSTRAINTS rex_briefs
+  MUST put the flags before the prompt
+  MUST write in every brief: objective, files owned, boundaries, how to prove it is done, what to report
+  MUST cap the count, the time and the spend before the first run
+  MUST have someone other than the author review the work
+  MUST let a rex skill win over this block when one is installed

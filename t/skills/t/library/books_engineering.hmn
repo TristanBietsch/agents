@@ -1,0 +1,128 @@
+# 105 engineering books. start with Designing Data-Intensive Applications,
+# Building Resilient Distributed Systems, then Database Internals.
+# one line per book, in plain words. cite the title and author, never a quote from memory.
+
+CONSTRAINTS books_tech_money_data_distributed_systems
+  MAY cite Designing Data-Intensive Applications (2nd ed., 2026) by Kleppmann, Riccomini: name the trade-off you took and what you lose when a node dies
+  MAY cite Database Internals by Petrov: know what reaches disk before you say "saved"
+  MAY cite Building Resilient Distributed Systems (2026) by Newman: timeouts, retries and idempotency are design, done up front
+  MAY cite Designing Distributed Systems by Burns: reuse a known pattern before inventing one
+  MAY cite Designing Event-Driven Systems by Stopford: events are facts. state is a view of them
+  MAY cite Building Event-Driven Microservices by Bellemare: a stream is a contract. version it
+  MAY cite Kafka: The Definitive Guide by Shapira, Palino, Sivaram, Petty: order holds inside a partition and nowhere else
+  MAY cite Streaming Systems by Akidau, Chernyak, Lax: when it happened and when you heard are different times
+  MAY cite Database Reliability Engineering by Campbell, Majors: the database is a product with users and an on-call
+  MAY cite PostgreSQL: Up and Running by Obe, Hsu: use what the database already does
+
+CONSTRAINTS books_tech_bitcoin_and_chains
+  MAY cite Mastering Bitcoin by Antonopoulos, Harding: verify it yourself. trust is the thing being removed
+  MAY cite Mastering the Lightning Network by Antonopoulos, Osuntokun, Pickhardt: settle rarely, and be able to at any moment
+  MAY cite Programming Bitcoin by Song: build it from bytes once, then use the library
+  MAY cite Mastering Ethereum by Antonopoulos, Wood: deployed code is a promise you can't edit
+
+CONSTRAINTS books_tech_architecture
+  MAY cite Fundamentals of Software Architecture by Richards, Ford: everything is a trade-off. record why
+  MAY cite Software Architecture: The Hard Parts by Ford, Richards, Sadalage, Dehghani: pull services apart only where the data allows it
+  MAY cite Building Evolutionary Architectures by Ford, Parsons, Kua, Sadalage: guard the architecture with tests that fail
+  MAY cite Building Microservices by Newman: if you can't deploy it alone, it isn't separate
+  MAY cite Monolith to Microservices by Newman: strangle the old system a piece at a time
+  MAY cite Learning Domain-Driven Design by Khononov: spend the design effort on the part that makes money
+  MAY cite Architecture Patterns with Python by Percival, Gregory: the domain knows nothing about the database
+  MAY cite Facilitating Software Architecture by Harmel-Law: anyone can decide, after asking those affected
+  MAY cite Learning Systems Thinking by Montalion: the relationships are the system
+  MAY cite Designing Web APIs by Jin, Sahni, Shevat: design for the developer who won't read the docs
+  MAY cite gRPC: Up and Running by Indrasiri, Kuruppu: the contract is written before either side
+  MAY cite High Performance Browser Networking by Grigorik: latency is the limit. count round trips
+
+CONSTRAINTS books_tech_reliability
+  MAY cite Site Reliability Engineering by Beyer, Jones, Petoff, Murphy (eds.): set a target, then spend what's left on shipping
+  MAY cite The Site Reliability Workbook by Beyer, Murphy, Rensin, Kawahara, Thorne (eds.): alert on users hurting, never on cpu
+  MAY cite Implementing Service Level Objectives by Hidalgo: pick the number users would pick
+  MAY cite Observability Engineering by Majors, Fong-Jones, Miranda: you should be able to ask a question you didn't plan for
+  MAY cite Chaos Engineering by Rosenthal, Jones: break it on a tuesday at 10am
+  MAY cite Infrastructure as Code by Morris: rebuild it from git or you don't own it
+  MAY cite Terraform: Up and Running by Brikman: state is the dangerous file. treat it that way
+
+CONSTRAINTS books_tech_security
+  MAY cite Building Secure and Reliable Systems by Adkins, Beyer, Blankinship, Lewandowski, Oprea, Stubblefield: security added later costs a rewrite
+  MAY cite Threat Modeling by Tarandach, Coles: draw it, then ask how you'd rob it
+  MAY cite Zero Trust Networks by Gilman, Barth: being inside the network proves nothing
+
+CONSTRAINTS books_tech_languages
+  MAY cite Programming Rust (3rd ed., 2026) by Blandy, Orendorff, Tindall: let the compiler hold the invariant
+  MAY cite Rust Atomics and Locks by Bos: if you can't name the ordering, use a mutex
+  MAY cite Command-Line Rust by Youens-Clark: write the test for the cli, then the cli
+  MAY cite Async Rust by Flitton, Morton: async is for waiting, threads are for working
+  MAY cite Learning Go by Bodner: write the plain version. everyone can read it
+  MAY cite Concurrency in Go by Cox-Buday: know who closes the channel
+  MAY cite Effective TypeScript by Vanderkam: types that allow bad states are bad types
+  MAY cite Programming TypeScript by Cherny: make the compiler finish the thought
+
+CONSTRAINTS books_tech_unix
+  MAY cite Efficient Linux at the Command Line by Barrett: one pipeline beats a script. a script beats a program
+  MAY cite Unix Power Tools by Powers, Peek, O'Reilly, Loukides: someone solved it in 1988
+  MAY cite Classic Shell Scripting by Robbins, Beebe: portable first, clever never
+  MAY cite sed & awk by Dougherty, Robbins: text is a database
+  MAY cite Learning the vi and Vim Editors by Robbins, Hannah: editing is a language. learn the grammar
+  MAY cite Linux System Programming by Love: every abstraction ends at a syscall
+  MAY cite Learning eBPF by Rice: ask the kernel instead of guessing
+  MAY cite Managing Projects with GNU Make by Mecklenburg: say what depends on what, and let it work
+  MAY cite Version Control with Git by Ponuthorai, Loeliger: commits are immutable. branches are sticky notes
+
+CONSTRAINTS books_tech_agents_and_ai
+  MAY cite AI Engineering by Huyen: write the eval before the prompt
+  MAY cite Building Applications with AI Agents by Albada: small tools with clear edges beat one big agent
+  MAY cite Designing Machine Learning Systems by Huyen: the data drifts. watch it
+  MAY cite Hands-On Large Language Models by Alammar, Grootendorst: know what a token is before paying for a million
+
+CONSTRAINTS books_tech_leading
+  MAY cite The Staff Engineer's Path by Reilly: your job is the big picture. code is one of the tools
+  MAY cite The Manager's Path by Fournier: know the job above and below yours
+  MAY cite Software Engineering at Google by Winters, Manshreck, Wright: engineering is programming plus time
+  MAY cite Tidy First? by Beck: clean up only when it makes the next change cheaper
+
+CONSTRAINTS books_tech_not_o_reilly_still_required
+  MAY cite The Unix Programming Environment by Kernighan, Pike: the power is in the combinations
+  MAY cite The Art of Unix Programming by Raymond: the rules, with reasons
+  MAY cite The Practice of Programming by Kernighan, Pike: simplicity, clarity, generality
+  MAY cite Release It! by Nygard: production is hostile. build for it
+  MAY cite A Philosophy of Software Design by Ousterhout: complexity is the enemy, and it arrives in small bites
+  MAY cite The Pragmatic Programmer by Thomas, Hunt: care about the craft, and fire tracer bullets
+  MAY cite Domain-Driven Design by Evans: use the customer's words in the code
+  MAY cite The Mythical Man-Month by Brooks: one mind, one design
+  MAY cite Systems Performance by Gregg: method first, then tools
+  MAY cite Accelerate by Forsgren, Humble, Kim: fast and stable arrive together
+  MAY cite Security Engineering by Anderson: most failures are incentives
+  MAY cite The C Programming Language by Kernighan, Ritchie: a small language, a small book, no wasted word
+  MAY cite Structure and Interpretation of Computer Programs by Abelson, Sussman: programs are for people to read
+  MAY cite Code by Petzold: from a light switch to a computer
+  MAY cite Computer Systems: A Programmer's Perspective by Bryant, O'Hallaron: know what your line becomes
+  MAY cite Operating Systems: Three Easy Pieces by Arpaci-Dusseau, Arpaci-Dusseau: virtualize, share, persist
+  MAY cite Advanced Programming in the UNIX Environment by Stevens, Rago: the system calls, done properly
+  MAY cite The Linux Programming Interface by Kerrisk: the answer is in here
+  MAY cite TCP/IP Illustrated, Volume 1 by Fall, Stevens: watch the packets
+  MAY cite The Algorithm Design Manual by Skiena: most problems are a known one in a hat
+  MAY cite Transaction Processing by Gray, Reuter: where the guarantees come from
+  MAY cite SQL Performance Explained by Winand: the index is a design decision
+  MAY cite Patterns of Distributed Systems by Joshi: name the pattern, then use it
+  MAY cite Enterprise Integration Patterns by Hohpe, Woolf: messages have shapes
+  MAY cite Patterns of Enterprise Application Architecture by Fowler: money is a type
+  MAY cite Refactoring by Fowler: small safe steps, tests green
+  MAY cite Working Effectively with Legacy Code by Feathers: legacy is code without tests
+  MAY cite Growing Object-Oriented Software, Guided by Tests by Freeman, Pryce: the test tells you the design hurts
+  MAY cite Continuous Delivery by Humble, Farley: if it hurts, do it more often
+  MAY cite Team Topologies by Skelton, Pais: team shape becomes system shape
+  MAY cite An Elegant Puzzle by Larson: organizations are systems too
+  MAY cite Staff Engineer by Larson: influence without the title
+  MAY cite The Phoenix Project by Kim, Behr, Spafford: unplanned work eats the plan
+  MAY cite Crafting Interpreters by Nystrom: build the language once
+  MAY cite The Rust Programming Language by Klabnik, Nichols, Krycho: start here for rust
+  MAY cite Rust for Rustaceans by Gjengset: start here after a year of rust
+  MAY cite The Go Programming Language by Donovan, Kernighan: the plain way, by a master of plain
+  MAY cite Programming in Lua by Ierusalimschy: a config language that respects you
+  MAY cite Cryptography Engineering by Ferguson, Schneier, Kohno: the attack is around the math
+  MAY cite Serious Cryptography by Aumasson: know which primitive, and why
+  MAY cite The Tangled Web by Zalewski: the browser is a hostile country
+  MAY cite Don't Make Me Think by Krug: every question on the page costs you
+  MAY cite Refactoring UI by Wathan, Schoger: space and weight before color
+  MAY cite Designing with Web Standards by Zeldman: html already does it

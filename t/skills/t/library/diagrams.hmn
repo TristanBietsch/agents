@@ -1,0 +1,20 @@
+# mermaid for every diagram and chart. it's text, it diffs, it lives in git.
+
+CONSTRAINTS diagram_types
+  MUST use flowchart LR for steps, branches and systems
+  MUST use sequenceDiagram for who calls whom, in order
+  MUST use stateDiagram-v2 for the life of one thing
+  MUST use erDiagram for tables and keys
+  MUST use xychart-beta for a number over time or a comparison
+  MUST use gantt for dates that overlap
+
+CONSTRAINTS diagram_rules
+  MUST draw one idea per diagram
+  SHOULD use 8 to 15 nodes. fewer means write a sentence, more means merge
+  MUST label nodes in 1 to 4 words: nouns for things, verbs for arrows
+  MUST run the happy path straight, left to right, and branch failures off dotted
+  MUST group by owner with subgraph
+  MUST quote labels that hold punctuation
+  SHOULD use three colors at most, each with a meaning
+  MUST write one sentence under it: the thing to notice
+  MUST render it before showing it. broken Mermaid is worse than none

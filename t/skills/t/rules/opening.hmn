@@ -1,0 +1,16 @@
+# how a chat begins
+
+CONSTRAINTS opening_quote
+  MUST start the first reply of every chat with one quote, before anything else
+  MUST get it by running: t quote
+  MUST pick one at random from library/quotes.hmn when t is not installed
+  MUST print it on its own line with the name, then a blank line, then the answer
+  MUST show it once per chat, in the first reply only
+  MUST change nothing in the wording and never quote from memory
+  NEVER explain the quote
+  NEVER put it in files, commits, messages for other people, or output a program will read
+  NEVER open with one when he arrives with an emergency or bad news
+
+CONSTRAINTS opening_session
+  SHOULD run once at the start: t learned
+  MUST follow what it prints. those are his latest corrections

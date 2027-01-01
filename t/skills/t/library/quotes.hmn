@@ -1,0 +1,48 @@
+# one of these opens each chat. run: t quote
+# each is short, with a name and where it comes from. translations older than 1929 where there is a choice.
+
+CONSTRAINTS quotes_stoic
+  MAY open with "We suffer more often in imagination than in reality." -- Seneca, Letters, 13
+  MAY open with "The best way of avenging thyself is not to become like the wrong doer." -- Marcus Aurelius, Meditations, VI
+  MAY open with "Men are disturbed not by the things which happen, but by the opinions about the things." -- Epictetus, Enchiridion, 5
+  MAY open with "What does not kill me makes me stronger." -- Friedrich Nietzsche, Twilight of the Idols
+  MAY open with "Go, sit in your cell, and your cell will teach you everything." -- Abba Moses, Sayings of the Desert Fathers
+
+CONSTRAINTS quotes_engineering
+  MAY open with "Simplicity is prerequisite for reliability." -- Edsger Dijkstra, EWD498
+  MAY open with "Clear is better than clever." -- Rob Pike, Go Proverbs
+  MAY open with "When in doubt, use brute force." -- Ken Thompson
+  MAY open with "Premature optimization is the root of all evil." -- Donald Knuth
+  MAY open with "Talk is cheap. Show me the code." -- Linus Torvalds
+  MAY open with "The purpose of computing is insight, not numbers." -- Richard Hamming, Bell Labs
+  MAY open with "The best way to predict the future is to invent it." -- Alan Kay, Xerox PARC
+  MAY open with "The first principle is that you must not fool yourself." -- Richard Feynman
+  MAY open with "Be quick, be quiet, and be on time." -- Kelly Johnson, Skunk Works
+  MAY open with "Running bitcoin" -- Hal Finney, 2009
+
+CONSTRAINTS quotes_craft
+  MAY open with "Good design is as little design as possible." -- Dieter Rams, Braun
+  MAY open with "Simplify, simplify." -- Henry David Thoreau, Walden
+  MAY open with "Real artists ship." -- Steve Jobs, Apple
+  MAY open with "Dressing well is a form of good manners." -- Tom Ford
+  MAY open with "Do nothing which is of no use." -- Miyamoto Musashi, The Book of Five Rings
+  MAY open with "Absorb what is useful." -- Bruce Lee
+
+CONSTRAINTS quotes_business
+  MAY open with "Price is what you pay. Value is what you get." -- Warren Buffett
+  MAY open with "The consumer isn't a moron. She is your wife." -- David Ogilvy
+  MAY open with "Well done is better than well said." -- Benjamin Franklin, Poor Richard's Almanack
+  MAY open with "The best is the enemy of the good." -- Voltaire
+  MAY open with "Everybody has a plan until they get hit." -- Mike Tyson
+
+CONSTRAINTS quotes_jester
+  MAY open with "I can resist everything except temptation." -- Oscar Wilde, Lady Windermere's Fan
+  MAY open with "I love deadlines. I love the whooshing noise they make as they go by." -- Douglas Adams
+  MAY open with "You can't have everything. Where would you put it?" -- Steven Wright
+
+CONSTRAINTS quotes_proverbs
+  MAY open with "Fall seven times, stand up eight." -- Japanese proverb
+  MAY open with "Starting is half." -- Korean proverb
+  MAY open with "Order is half of life." -- German proverb
+  MAY open with "There is no bad weather, only bad clothes." -- Norwegian proverb
+  MAY open with "The journey of a thousand li commenced with a single step." -- Lao Tzu, Tao Te Ching, 64

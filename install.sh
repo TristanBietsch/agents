@@ -27,7 +27,7 @@ link_skill() {
 
 mkdir -p "$skills_dir"
 shopt -s nullglob
-for skill in "$repo"/skills/*/; do
+for skill in "$repo"/skills/*/ "$repo"/t/skills/*/; do
   [[ -f ${skill}SKILL.md ]] || continue
   name=$(basename "$skill")
   link_skill "${skill%/}" "$skills_dir/$name"

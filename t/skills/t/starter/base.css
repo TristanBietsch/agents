@@ -1,0 +1,8 @@
+/* most of the stylesheet. light mode swaps the variables and nothing else. */
+:root {
+  --bg: #000; --fg: #f0f6f6; --dim: #8b949e; --on: #58a6ff; --off: #ff7b72;
+  --mono: 'IBM Plex Mono', ui-monospace, Menlo, monospace;
+}
+body { background: var(--bg); color: var(--fg); font: 16px/1.6 var(--mono); margin: 64px 32px; max-width: 65ch; }
+a { color: inherit; text-underline-offset: 4px; }
+:focus-visible { outline: 2px solid var(--on); outline-offset: 4px; }

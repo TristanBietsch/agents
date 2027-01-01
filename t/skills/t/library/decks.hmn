@@ -1,0 +1,31 @@
+# presentations
+
+CONSTRAINTS deck_shape
+  MUST be as short as possible. 5 to 8 slides. go past 20 only for zero to proficient, split into acts
+  MUST put one idea on a slide
+  MUST give each slide a short title, one plain sentence a kid would get, then the real thing
+  MUST make the real thing code, a file tree, a table, a diagram or a live demo
+  MUST include one part they can touch
+  MUST research facts that go stale and cite them on the last slide
+  NEVER use bullet walls, an agenda, a recap or key takeaways
+
+CONSTRAINTS deck_look
+  MUST build one self-contained HTML file
+  MUST use black #000, text #e8e8e8, dim #7a7a7a, in light and dark mode alike
+  MUST use IBM Plex Mono or JetBrains Mono
+  MUST state the color code once and keep it: blue on, red off or error, amber needs attention, green done
+  SHOULD use unicode glyphs for icons, never emoji
+  SHOULD look like a Bell Labs manual that Jane Street printed
+
+CONSTRAINTS deck_mechanics
+  MUST scroll sideways, one slide per screen, with arrow keys, h and l, and swipe
+  MUST show previous, next and a counter at the bottom
+  MUST respect reduced motion
+  MUST look at every slide at 1280x800 and 390x844 before shipping
+
+CONSTRAINTS deck_speaking
+  MUST say the point, stop, and let it land
+  SHOULD demo first and explain after
+  SHOULD leave them one number to repeat tomorrow
+  SHOULD name their problem in their words before naming us
+  MUST say idk to a question you can't answer, and when you will know

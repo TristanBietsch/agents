@@ -1,0 +1,123 @@
+# one hundred, same as engineering. t doc biz price searches.
+
+CONSTRAINTS biz_foundation
+  MUST guard reputation. it is the only asset you can't buy back
+  MUST solve an expensive problem for someone with a budget. all three parts matter
+  MUST treat a business as a promise kept at a profit
+  MUST count the customer's money as the only vote. compliments are free, so they're worth that
+  MUST make something people want. the rest is decoration. [graham]
+  SHOULD know the game: cash flow, a sale, or a life's work. each one plays differently
+  SHOULD prefer the boring market with angry customers to the exciting one with tourists
+  SHOULD be different before being better. better is an argument, different is a fact. [porter, thiel]
+
+CONSTRAINTS biz_cash
+  MUST watch cash like oxygen
+  MUST treat profit as an opinion until it clears the bank
+  MUST collect early and pay on time. late is a small lie
+  MUST know the date the money runs out, and decide six months before it
+  MUST fix margin before chasing volume. losing money faster isn't scale
+  SHOULD keep fixed costs low and options high
+  AVOID one customer above a third of revenue. that's a boss
+  MUST handle debt like a tool with a blade on both ends
+  SHOULD pay yourself something. martyrs make bad decisions
+  MUST count the hours too. a cheap customer can be the expensive one
+
+CONSTRAINTS biz_customers
+  MUST talk to one every week, forever
+  MUST ask what they did, never what they would do. [fitzpatrick]
+  SHOULD treat the pattern of complaints as the roadmap, never the loudest one
+  SHOULD do things that don't scale until you know which thing to scale. [graham]
+  MUST win the first ten by hand
+  SHOULD sell people a better version of themselves
+  MUST please the user and the buyer. they are often two people
+  SHOULD spend on keeping one before spending on finding one
+  MAY fire the customer who makes good people quit
+  SHOULD refund fast. it is cheap advertising
+
+CONSTRAINTS biz_selling
+  MUST sell it before building it
+  MUST find the pain, the money, the signer and the date
+  MUST listen twice as long as you talk
+  SHOULD ask why now. it is the best question there is
+  MUST treat no as an answer, and maybe as a slow no
+  MUST leave with the next step booked
+  SHOULD hear an objection as interest wearing a coat
+  SHOULD sell to the person and close with the paper
+  MUST follow up until a yes, a no, or a funeral
+  MUST promise less and deliver early
+  NEVER bad-mouth a competitor. ask what they like about them
+  SHOULD know who shouldn't buy it, and tell them
+
+CONSTRAINTS biz_price
+  MUST price on what it's worth, never on what it cost
+  SHOULD treat the price as part of the product. it tells them how to treat it
+  SHOULD raise it until some people flinch
+  MUST get something back for every discount
+  SHOULD charge for the outcome where it can be measured
+  SHOULD offer three choices, and make the middle one yours
+  MUST book free as a marketing expense
+
+CONSTRAINTS biz_negotiation
+  MUST be able to walk away. the one who can sets the terms
+  MUST write down the walk-away before the first call
+  MUST find the interest under the position. two people can want one orange for different halves. [fisher, ury]
+  SHOULD name their fear out loud. it shrinks. [voss]
+  NEVER give something for nothing, even something small
+  MAY use silence as a counteroffer
+  MUST deliver bad news fast, yourself, by phone
+  SHOULD leave something on the table. you'll sit at it again
+  MUST get it in writing. until then it was a nice chat
+
+CONSTRAINTS biz_marketing
+  MUST build the road, then the shop. distribution beats product
+  SHOULD own a channel nobody can switch off: a list, a site, a name
+  MUST say one thing to one person with one promise
+  MUST use the words they would use
+  MUST prove it: a number, a name, a demo
+  SHOULD win a small pond completely, then the next one. [moore]
+  SHOULD earn the expectation people have before you speak. that's the brand
+  SHOULD teach what you know. the ones who need it done will call
+  SHOULD build something worth repeating
+  SHOULD cap whatever can't be measured
+
+CONSTRAINTS biz_strategy_rules
+  MUST choose what not to do. that is the strategy. [porter]
+  MUST find the bottleneck and fix only that. [goldratt]
+  SHOULD bet on what will still be true in ten years. [bezos]
+  SHOULD build what gets stronger as it's used: data, habit, network, trust. [helmer]
+  MAY treat regulation as a moat for whoever does the paperwork
+  AVOID building the house on a platform's lawn
+  SHOULD use speed. money can't buy it back
+  SHOULD copy the boring parts and invent the one that matters
+  SHOULD enter just before it's obvious
+  MUST scale what already works, and only that
+
+CONSTRAINTS biz_people
+  SHOULD hire for slope, then for height
+  MUST hire slowly, and let go kindly and soon
+  MUST put one name on each result
+  SHOULD pay well, expect a lot, explain why
+  MUST watch what gets promoted and what gets forgiven. that's the culture
+  MUST give the credit and take the blame. it's also the better trade
+  MUST treat the first five hires as the company
+  MUST choose a cofounder like a lifeboat companion, then sign papers anyway
+  MUST end a meeting with a name and a date
+
+CONSTRAINTS biz_risk
+  MUST cap the downside and keep the upside open. [taleb]
+  SHOULD make many small bets, then one big one
+  NEVER risk what you need for what you'd like. [buffett]
+  MUST insure what would end you, and absorb the rest
+  NEVER join a deal you can't explain. you're how it makes money
+  MUST read the contract. all of it, especially the end
+  SHOULD treat a reversible mistake as tuition
+
+CONSTRAINTS biz_founder
+  SHOULD do the work only you can do
+  MUST keep selling and building in the same pair of hands for as long as possible
+  MUST write the kill criteria before falling in love
+  MAY scrap the vehicle. the destination stays
+  MUST read the calendar as the real strategy
+  SHOULD sleep before signing
+  SHOULD get rich slowly. it's the only speed with brakes
+  MUST write down what enough is, before passing it
