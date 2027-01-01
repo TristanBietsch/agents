@@ -164,7 +164,8 @@ pub fn strays(root: &Path) -> io::Result<(Vec<String>, usize)> {
     let mut todo = vec![root.to_path_buf()];
     while let Some(dir) = todo.pop() {
         let entries = std::fs::read_dir(&dir).map_err(|e| {
-            io::Error::new(e.kind(), format!("{}: {e}. Check the path", dir.display()))
+            let shown = crate::refine::clean(&dir.display().to_string());
+            io::Error::new(e.kind(), format!("{shown}: {e}. Check the path"))
         })?;
         for e in entries {
             let e = e?;
@@ -185,7 +186,8 @@ pub fn strays(root: &Path) -> io::Result<(Vec<String>, usize)> {
             } else if name.ends_with(".hmn") {
                 hmn += 1;
             } else if !ALLOWED.contains(&rel.as_str()) {
-                stray.push(rel);
+                // a crafted file name must not send escape codes to the terminal
+                stray.push(crate::refine::clean(&rel));
             }
         }
     }
@@ -264,6 +266,18 @@ mod tests {
             w.next().is_some_and(|w| KEYWORDS.contains(&w))
                 || l.contains("**") && !l.starts_with("- **")
         })
+    }
+
+    #[test]
+    fn stray_names_drop_control_characters() {
+        let d = std::env::temp_dir().join(format!("t-strays-{}", std::process::id()));
+        std::fs::create_dir_all(&d).unwrap();
+        // ESC built from its code: escape literals are allowed only in out.rs
+        let name = format!("a{}[31m\x07.md", char::from(27));
+        std::fs::write(d.join(name), "").unwrap();
+        let (stray, _) = strays(&d).unwrap();
+        std::fs::remove_dir_all(&d).unwrap();
+        assert_eq!(stray, ["a[31m.md"]);
     }
 
     #[test]

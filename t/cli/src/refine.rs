@@ -105,7 +105,7 @@ fn decode(s: &str) -> String {
 }
 
 /// Control characters dropped, so a crafted file can't send escape codes to the terminal.
-fn clean(s: &str) -> String {
+pub fn clean(s: &str) -> String {
     s.chars().filter(|c| !c.is_control()).collect()
 }
 
