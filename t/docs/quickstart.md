@@ -1,6 +1,6 @@
 # Quickstart
 
-Build from a checkout of the agents repository with Rust 1.88 or newer (the code uses Rust 2024 edition `let` chains). The first build downloads crates, so it needs the network. The CLI has no runtime service to start.
+Build from a checkout of the agents repository with Rust 1.88 or newer (the code uses Rust 2024 edition `let` chains). The first build downloads crates, so it needs the network, and it needs a C compiler because the `config.lua` support builds Lua 5.4 from vendored C source. The CLI has no runtime service to start.
 
 ## Build and link
 
