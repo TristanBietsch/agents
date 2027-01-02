@@ -27,7 +27,9 @@ Piped output of every command from before matches the old bytes, with three exce
 
 1. Review the worktree diff and commit the t paths in the main agents checkout, signed.
 2. Run `bash t/test.sh` from the agents repo root.
-3. Tick the rows at the end of `CHECKLIST.md` that need a person: Ghostty with the theme, the other terminals, tmux, SSH from a phone.
+3. Tick the 0.1.0 rows at the end of `CHECKLIST.md` that need a person: Ghostty with the theme, macOS Terminal.app or iTerm2, tmux, and SSH from a phone at 40 to 60 columns.
+
+kitty, WezTerm, Alacritty, the Linux console and Windows Terminal are not verified for 0.1.0.
 
 ## Install
 

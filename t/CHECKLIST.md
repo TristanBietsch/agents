@@ -138,13 +138,14 @@ Hook speed on a big log: the hook reads all of `events.tsv` but replays only the
 
 ## Not run here
 
-These need a person at the terminal. Tick each one by hand before the 0.1.0 release.
+These need a person at the terminal. Tick the 0.1.0 rows by hand before the 0.1.0 release. The other rows are not verified in 0.1.0.
 
-| where | check |
-|---|---|
-| Ghostty with the dotfiles theme | 24-bit colors match `~/dotfiles/theme/themes/<active>/colors.env` by eye |
-| macOS Terminal.app, iTerm2, kitty, WezTerm, Alacritty | colors show, rows cut at the window width |
-| tmux | colors pass through; width comes from the pane (set `COLUMNS` if it does not) |
-| SSH from a phone at 40 to 60 columns | rows cut on words, nothing wraps |
-| Linux console | `T_ASCII=1` reads well |
-| Windows Terminal | builds and runs |
+| where | check | scope |
+|---|---|---|
+| Ghostty with the dotfiles theme | 24-bit colors match `~/dotfiles/theme/themes/<active>/colors.env` by eye | 0.1.0 |
+| macOS Terminal.app or iTerm2 | colors show, rows cut at the window width | 0.1.0 |
+| tmux | colors pass through; width comes from the pane (set `COLUMNS` if it does not) | 0.1.0 |
+| SSH from a phone at 40 to 60 columns | rows cut on words, nothing wraps | 0.1.0 |
+| kitty, WezTerm, Alacritty | colors show, rows cut at the window width | not verified in 0.1.0 |
+| Linux console | `T_ASCII=1` reads well | not verified in 0.1.0 |
+| Windows Terminal | builds and runs | not verified in 0.1.0 |
